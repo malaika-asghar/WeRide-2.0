@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "446166610419",
+    "project_id": "weride-21f1a",
+    "storage_bucket": "weride-21f1a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:446166610419:android:21fdd7e2c4db0fe6502286",
+        "android_client_info": {
+          "package_name": "com.example.weride"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPiI51-XN-KV6aF9qlu-cYz0pOqAg7eU4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
