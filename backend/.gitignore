@@ -1,0 +1,7 @@
+.env
+venv/
+__pycache__/
+*.pyc
+flutter/ephemeral
+
+firebase-service-account.json
